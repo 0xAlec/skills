@@ -12,6 +12,34 @@ This private repository is the source of truth for Alec's local skills and the p
 
 [Anthropic's doc-coauthoring](https://github.com/anthropics/skills/tree/6e83444ffacecd38b93d1be8381967de84a427f6/skills/doc-coauthoring) is not bundled because the upstream skill has no explicit license.
 
+## Emil Kowalski's skills
+
+Vendored from [emilkowalski/skills at `f2a50de`](https://github.com/emilkowalski/skills/tree/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills), [MIT](https://github.com/emilkowalski/skills/blob/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/LICENSE). Each skill includes the upstream license so it travels with the skill when uploaded individually.
+
+| Skill | Use |
+| --- | --- |
+| [animate](skills/animate/SKILL.md) | Implement web animations with purposeful motion, easing, duration, and interruption. |
+| [animate-expo](skills/animate-expo/SKILL.md) | Build animations, gestures, and screen transitions in React Native and Expo. |
+| [animation-performance](skills/animation-performance/SKILL.md) | Diagnose dropped frames and keep motion within the frame budget. |
+| [animation-vocabulary](skills/animation-vocabulary/SKILL.md) | Find precise terms for motion effects. |
+| [apple-design](skills/apple-design/SKILL.md) | Apply Apple's interface and fluid-motion principles to web UI. |
+| [ask-emil](skills/ask-emil/SKILL.md) | Find the right Emil skill or sequence for a task. |
+| [ask-sonner](skills/ask-sonner/SKILL.md) | Configure, style, and troubleshoot Sonner toasts. |
+| [break-ui](skills/break-ui/SKILL.md) | Stress-test UI with worst-case content and data. |
+| [choreograph](skills/choreograph/SKILL.md) | Sequence motion across multiple UI elements. |
+| [emil-design-eng](skills/emil-design-eng/SKILL.md) | Polish component interactions, transitions, and small visual details. |
+| [find-animation-opportunities](skills/find-animation-opportunities/SKILL.md) | Identify where motion supports the interface and where to skip it. |
+| [fix-layout-shift](skills/fix-layout-shift/SKILL.md) | Record and fix layout shifts on mobile and desktop. |
+| [gestures](skills/gestures/SKILL.md) | Build interruptible drag, swipe, and sheet interactions. |
+| [improve-animations](skills/improve-animations/SKILL.md) | Produce a prioritized motion audit and implementation plans. |
+| [learn-taste](skills/learn-taste/SKILL.md) | Turn design corrections into reusable project rules. |
+| [mobile-native](skills/mobile-native/SKILL.md) | Make mobile web UI feel native with better touch and viewport behavior. |
+| [pick-ui-library](skills/pick-ui-library/SKILL.md) | Select proven libraries for common frontend tasks. |
+| [prototype](skills/prototype/SKILL.md) | Build distinct UI alternatives with a live visual switcher. |
+| [remove-animations](skills/remove-animations/SKILL.md) | Remove unnecessary or distracting motion. |
+| [review-animations](skills/review-animations/SKILL.md) | Critique motion implementation and flag specific problems. |
+| [write-swift](skills/write-swift/SKILL.md) | Write and review modern Swift, including concurrency, API design, and tests. |
+
 ## Sync on your laptop
 
 Authenticate to GitHub as `0xAlec`. Clone the repository into the skills folder your local agent uses. This example uses `~/.claude/skills`; change it to `~/.agents/skills` if that's where your agent looks.
