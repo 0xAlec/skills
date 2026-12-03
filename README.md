@@ -9,6 +9,10 @@ This private repository is the source of truth for Alec's local skills and the p
 | [frontend-design](skills/frontend-design/SKILL.md) | Design distinctive frontends for new or existing products. | [Anthropic](https://github.com/anthropics/skills/tree/6e83444ffacecd38b93d1be8381967de84a427f6/skills/frontend-design), Apache 2.0 |
 | [technical-writing](skills/technical-writing/SKILL.md) | Write and review developer-facing prose. | [Lauren Tan's pstack](https://github.com/cursor/plugins/tree/4d765844c6c93c170ea776e338068c78f9d56030/pstack), MIT |
 | [unslop](skills/unslop/SKILL.md) | Edit out common AI writing patterns without changing the meaning. | [Lauren Tan's pstack](https://github.com/cursor/plugins/tree/4d765844c6c93c170ea776e338068c78f9d56030/pstack), MIT |
+| [design-critique](skills/design-critique/SKILL.md) | Review mockups for usability, hierarchy, and consistency. | [Anthropic](https://github.com/anthropics/knowledge-work-plugins/tree/93a4bd1e3f6d2fcdb8a826e036fe4a2c2fa006c6/design/skills/design-critique), Apache-2.0 |
+| [accessibility](skills/accessibility/SKILL.md) | Audit and improve web accessibility against WCAG 2.2. | [Addy Osmani](https://github.com/addyosmani/web-quality-skills/tree/afa8da942115f2961fdbfa80807ea0b232ff6c00/skills/accessibility), MIT |
+
+For the connector placeholders used by `design-critique`, see [Anthropic's connector guide](https://github.com/anthropics/knowledge-work-plugins/blob/93a4bd1e3f6d2fcdb8a826e036fe4a2c2fa006c6/design/CONNECTORS.md).
 
 [Anthropic's doc-coauthoring](https://github.com/anthropics/skills/tree/6e83444ffacecd38b93d1be8381967de84a427f6/skills/doc-coauthoring) is not bundled because the upstream skill has no explicit license.
 
