@@ -1,2 +1,49 @@
-# skills
-Alec's personal Devin skills
+# Alec's skills
+
+This private repository is the source of truth for Alec's local skills and the personal Devin plugin `account-upload:user-default`. The personal upload does not require enabling enterprise CLI plugins.
+
+| Skill | Use | Source |
+| --- | --- | --- |
+| [socratic-tutor](skills/socratic-tutor/SKILL.md) | Work toward mastery with guided questions and spaced review. | Alec's existing Devin skill, unchanged |
+| [visual-explainer](skills/visual-explainer/SKILL.md) | Generate HTML diagrams, technical explainers, and slide decks. | [Nico Bailon](https://github.com/nicobailon/visual-explainer/tree/916b21212eac7ed002d00ef5dd12695099775521), MIT |
+| [frontend-design](skills/frontend-design/SKILL.md) | Design distinctive frontends for new or existing products. | [Anthropic](https://github.com/anthropics/skills/tree/6e83444ffacecd38b93d1be8381967de84a427f6/skills/frontend-design), Apache 2.0 |
+| [technical-writing](skills/technical-writing/SKILL.md) | Write and review developer-facing prose. | [Lauren Tan's pstack](https://github.com/cursor/plugins/tree/4d765844c6c93c170ea776e338068c78f9d56030/pstack), MIT |
+| [unslop](skills/unslop/SKILL.md) | Edit out common AI writing patterns without changing the meaning. | [Lauren Tan's pstack](https://github.com/cursor/plugins/tree/4d765844c6c93c170ea776e338068c78f9d56030/pstack), MIT |
+
+[Anthropic's doc-coauthoring](https://github.com/anthropics/skills/tree/6e83444ffacecd38b93d1be8381967de84a427f6/skills/doc-coauthoring) is not bundled because the upstream skill has no explicit license.
+
+## Sync on your laptop
+
+Authenticate to GitHub as `0xAlec`. Clone the repository into the skills folder your local agent uses. This example uses `~/.claude/skills`; change it to `~/.agents/skills` if that's where your agent looks.
+
+```sh
+skills_dir="$HOME/.claude/skills"
+mkdir -p "$skills_dir"
+git clone git@github.com:0xAlec/skills.git "$skills_dir/alec-skills"
+```
+
+If your agent only finds skills directly under that folder, link the bundled skills into it. If a name already exists, compare the copies before moving it aside; the command won't replace it.
+
+```sh
+for skill in "$skills_dir/alec-skills/skills/"*; do
+  ln -s "$skill" "$skills_dir/"
+done
+```
+
+Work in the clone, not a separate copy. Pull before editing, then commit the directory you changed and push it to GitHub. This example updates `unslop`:
+
+```sh
+cd "$skills_dir/alec-skills"
+git pull --ff-only
+git add skills/unslop/
+git commit -m "Update unslop skill"
+git push
+```
+
+Put each new skill, including your local visualizer skills, in `skills/<name>/SKILL.md`. Keep any references or scripts in the same skill directory. Link the new directory locally if needed.
+
+## Sync with Devin
+
+After a change lands on GitHub, ask your Bot to re-sync `account-upload:user-default` from `0xAlec/skills`. The Bot needs access to the private repository; the personal plugin upload is a snapshot, not a live GitHub connection.
+
+For a change made in Devin, ask the Bot to work from the GitHub repo and commit the change there before refreshing the personal plugin. Then run `git pull --ff-only` in your local clone. Don't edit the uploaded snapshot directly.
