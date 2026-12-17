@@ -21,6 +21,7 @@ This private repository is the source of truth for two Devin plugins:
 | [frontend-design](plugins/design/skills/frontend-design/SKILL.md) | Design distinctive frontends for new or existing products. | [Anthropic](https://github.com/anthropics/skills/tree/6e83444ffacecd38b93d1be8381967de84a427f6/skills/frontend-design), Apache 2.0 |
 | [design-critique](plugins/design/skills/design-critique/SKILL.md) | Review mockups for usability, hierarchy, and consistency. | [Anthropic](https://github.com/anthropics/knowledge-work-plugins/tree/93a4bd1e3f6d2fcdb8a826e036fe4a2c2fa006c6/design/skills/design-critique), Apache-2.0 |
 | [accessibility](plugins/design/skills/accessibility/SKILL.md) | Audit and improve web accessibility against WCAG 2.2. | [Addy Osmani](https://github.com/addyosmani/web-quality-skills/tree/afa8da942115f2961fdbfa80807ea0b232ff6c00/skills/accessibility), MIT |
+| [excalidraw-style](plugins/design/skills/excalidraw-style/SKILL.md) | Create hand-drawn technical and product diagrams in Excalidraw style. | Written by Jobs |
 
 For the connector placeholders used by `design-critique`, see [Anthropic's connector guide](https://github.com/anthropics/knowledge-work-plugins/blob/93a4bd1e3f6d2fcdb8a826e036fe4a2c2fa006c6/design/CONNECTORS.md).
 
