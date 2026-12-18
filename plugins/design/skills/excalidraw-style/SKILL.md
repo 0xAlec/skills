@@ -12,7 +12,7 @@ Use this skill when creating architecture, workflow, data-model, before/after co
 ### Canvas and Surface
 - **Background:** Warm off-white paper canvas (`#FAF9F5` or `#FDFBF7`) with generous outer margins and breathing room between bands.
 - **Cards:** Crisp white (`#FFFFFF`) rounded rectangles (`8px–10px` radius) with thin, clean strokes (`1.5px–2px`) and no heavy drop shadows.
-- **Orchestration / runtime boundaries:** Dashed rounded containers (`stroke-dasharray`, muted slate `#94A3B8` or `#78716C`) with a subtle right-aligned mode label when meaningful (e.g., `deterministic`).
+- **Orchestration / runtime boundaries:** Dotted rounded containers (`strokeStyle: "dotted"` / dotted `stroke-dasharray`, muted slate `#94A3B8` or `#78716C`) for Temporal workflows (see *Temporal Workflow Diagrams* below); dashed rounded containers for other runtime or service boundaries, with a subtle right-aligned mode label when meaningful (e.g., `deterministic`).
 - **Band separators:** Single thin horizontal rule (`#E2E8F0` / `#D6D3D1`) separating the primary flow from edge-case, recovery, or comparison bands.
 
 ### Typography
@@ -42,7 +42,7 @@ Keep 85%+ of the canvas neutral (paper background, white cards, charcoal ink `#1
 ## Layout Pattern
 
 1. **Header band:** Left title + monospace eyebrow; optional right-aligned takeaway when it adds a real fact.
-2. **Primary flow band (middle):** Left-to-right flow (trigger/caller -> dashed orchestration container with numbered activity/stage cards -> supporting stores and user-visible output cards below).
+2. **Primary flow band (middle):** Left-to-right flow (trigger/caller -> orchestration container with numbered activity/stage cards -> supporting stores and user-visible output cards below).
 3. **Failure / recovery / edge-case band (bottom, below a thin horizontal rule):** Section title left, plain principle right, followed by a uniform 3–4 column grid of equal-height cards. Each card has:
    - Preset icon + clear title
    - Optional mini inline flow (`[saved root_ts] -> [Activity 2 only]`) when a sequence is clearer visually than in prose
@@ -51,6 +51,16 @@ Keep 85%+ of the canvas neutral (paper background, white cards, charcoal ink `#1
 4. **Footer:** Left-aligned muted caveat/boundary note; right-aligned subtle scope tag.
 
 For **Before / After** or **Main vs PR** comparisons, use a clean two-column side-by-side layout showing the same concrete example on both sides, with minimal captions and a subtle blue highlight/border on the intended or new state.
+
+## Temporal Workflow Diagrams
+
+Whenever a diagram depicts Temporal workflows, follow these structural conventions:
+
+- **Workflow boundaries (dotted containers):** Enclose every Temporal workflow in a dotted rounded container (`strokeStyle: "dotted"` in Excalidraw JSON, or dotted `stroke-dasharray: 2 4` in SVG/CSS). Place the official Temporal brand icon and the exact workflow name in monospace in the container header (e.g., `ClientAgentDeliveryWorkflow`). Add a right-aligned mode tag (such as `deterministic`) only when it clarifies a real constraint.
+- **Activities (solid individually named boxes):** Draw each registered Temporal activity as its own solid-bordered white card labeled with its exact registered activity name in monospace (e.g., `client_agent_check_waiver_nudge`). Do not combine multiple activities into one generic card or paraphrase registered names.
+- **Non-activity helpers, tools, and proposed names:** Visually and textually distinguish non-activity helpers, tools, or in-workflow calls from registered Temporal activities (for example, with a muted eyebrow such as `HELPER` / `TOOL` / `IN-WORKFLOW` or a softer border/pill). Explicitly mark any unimplemented or proposed workflow, activity, or tool name (e.g., `(proposed)`).
+- **Child workflows (nested dotted boundaries):** When a workflow starts or reuses another Temporal workflow as a child workflow, draw the child as a nested dotted Temporal workflow container with its own Temporal icon and exact workflow name, and label the connector `child workflow` (or `reused child workflow`).
+- **Before / After and v1 vs v2 delineation:** Show clearly what changes vs what stays reused. Keep unchanged or reused workflows and activities in neutral styling (tagged `reused` where helpful), and highlight only the swapped dispatch call, modified/new activity, or new workflow boundary in blue (`#1D4ED8` / `#EFF6FF`). Always verify in code whether an existing workflow is removed or reused as a child workflow before drawing it as deleted.
 
 ## Writing Clean, Slop-Free Copy
 

@@ -23,6 +23,12 @@ This private repository is the source of truth for two Devin plugins:
 | [accessibility](plugins/design/skills/accessibility/SKILL.md) | Audit and improve web accessibility against WCAG 2.2. | [Addy Osmani](https://github.com/addyosmani/web-quality-skills/tree/afa8da942115f2961fdbfa80807ea0b232ff6c00/skills/accessibility), MIT |
 | [excalidraw-style](plugins/design/skills/excalidraw-style/SKILL.md) | Create hand-drawn technical and product diagrams with plain, specific copy. | Written by Jobs |
 
+### Design rules
+
+| Rule | Trigger | Source |
+| --- | --- | --- |
+| [temporal-workflow-diagrams](plugins/design/rules/temporal-workflow-diagrams.md) | Diagrams showing Temporal workflows, activities, child workflows, or v1/v2 comparisons. | Written by Jobs |
+
 For the connector placeholders used by `design-critique`, see [Anthropic's connector guide](https://github.com/anthropics/knowledge-work-plugins/blob/93a4bd1e3f6d2fcdb8a826e036fe4a2c2fa006c6/design/CONNECTORS.md).
 
 [Anthropic's doc-coauthoring](https://github.com/anthropics/skills/tree/6e83444ffacecd38b93d1be8381967de84a427f6/skills/doc-coauthoring) is not bundled because the upstream skill has no explicit license.
